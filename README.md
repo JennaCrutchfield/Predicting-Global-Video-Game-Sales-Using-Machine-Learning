@@ -24,7 +24,7 @@ Predictor variables include:
 
 The target variable is global sales, measured in millions of units.
 
-[Dataset Repository](INSERT-GITHUB-REPOSITORY-URL)
+(https://www.kaggle.com/datasets/ibriiee/video-games-sales-dataset-2022-updated-extra-feat)
 
 ## Tools and Technologies
 
