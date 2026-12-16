@@ -24,6 +24,10 @@ Predictor variables include:
 
 The target variable is global sales, measured in millions of units.
 
+### Global Sales Distribution
+<img width="868" height="547" alt="image" src="https://github.com/user-attachments/assets/4eba495e-a0a4-4f55-8e5b-ba2df1617fb6" />
+Global video game sales exhibit a strongly right-skewed distribution, with 87.58% of games selling fewer than one million units.
+
 https://www.kaggle.com/datasets/ibriiee/video-games-sales-dataset-2022-updated-extra-feat
 
 ## Tools and Technologies
@@ -77,12 +81,22 @@ Compared with the mean-prediction baseline, it achieved:
 - 31.8% reduction in MAE
 - 18.5% reduction in RMSE
 
+  ### Actual vs. Predicted Sales
+ <img width="889" height="690" alt="image" src="https://github.com/user-attachments/assets/c452d33f-cc3e-419e-84b2-c2b294357a2b" />
+ The tuned Gradient Boosting model captures general sales patterns but struggles to accurately predict extreme sales values.
+
+
 ## Key Findings
 
 - Global video game sales exhibited a strongly right-skewed distribution.
 - Nonlinear models generally outperformed linear regression.
 - User review count, platform, critic score, and publisher were influential predictors in the selected model.
 - Extreme sales values remained difficult to predict.
+
+### Feature Importance
+<img width="989" height="590" alt="image" src="https://github.com/user-attachments/assets/4394720f-4b1c-4520-8ba0-45e542321041" />
+User review count, platform, critic score, and publisher were among the most influential predictors in the tuned Gradient Boosting model. Feature importance reflects model reliance rather than causation.
+
 
 ## Limitations and Future Work
 
